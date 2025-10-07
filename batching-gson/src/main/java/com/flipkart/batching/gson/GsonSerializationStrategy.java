@@ -77,7 +77,7 @@ public class GsonSerializationStrategy<E extends Data, T extends Batch> implemen
     @Nullable
     private RuntimeTypeAdapterFactory<Batch> runTimeBatchTypeAdapter;
 
-    public GsonSerializationStrategy(@NonNull TypeAdapter<E> dataTypeAdapter, TypeAdapter<T> batchTypeAdapter) {
+    public GsonSerializationStrategy(@NonNull TypeAdapter<E> dataTypeAdapter,@Nullable TypeAdapter<T> batchTypeAdapter) {
         this.dataTypeAdapter = dataTypeAdapter;
         this.batchTypeAdapter = batchTypeAdapter;
     }
